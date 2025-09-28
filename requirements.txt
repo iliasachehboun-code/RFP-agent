@@ -1,0 +1,8 @@
+agno
+pygsheets
+pandas
+psycopg[binary]
+SQLAlchemy>=2.0
+pgvector
+openai
+python-dotenv
